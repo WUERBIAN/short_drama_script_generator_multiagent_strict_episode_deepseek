@@ -1,0 +1,41 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Generated data
+data/last_generation.json
+data/script_versions.json
+data/ai_scripts/*
+!data/ai_scripts/.gitkeep
+data/video_projects/*
+!data/video_projects/.gitkeep
+data/video_exports/*
+!data/video_exports/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+data/scripts/*
+!data/scripts/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+data/projects/*
+!data/projects/.gitkeep
+data/backups/*
+!data/backups/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
